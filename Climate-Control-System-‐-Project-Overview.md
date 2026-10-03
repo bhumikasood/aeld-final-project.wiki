@@ -16,7 +16,7 @@ The Climate Control System emulates a household thermostat in embedded Linux. A 
 The target build system will use Buildroot for the Linux kernel. 
 
 # Hardware Platform
-The hardware platform will be a Raspberry Pi 3B.
+The hardware platform will be a Raspberry Pi 3B which is supported by Buildroot. 
 
 # Open Source Project Used
 No third-party open source packages other than Buildroot will be used.
