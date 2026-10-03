@@ -39,6 +39,7 @@ No shared material will be used.
 
 # Source Code Organization
 Buildroot repository will be hosted at: [aesd-final-project](https://github.com/bhumikasood/aeld-final-project)
+
 Device driver repository will be hosted at: [/drivers](https://github.com/bhumikasood/aeld-final-project)
 
 # Group Overview
