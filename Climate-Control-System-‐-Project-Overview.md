@@ -32,6 +32,7 @@ No shared material will be used.
 
 # Source Code Organization
 Buildroot repository will be hosted at: TBD
+
 Device repository will be hosted at: TBD
 
 # Group Overview
