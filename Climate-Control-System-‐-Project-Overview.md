@@ -1,0 +1,35 @@
+# Overview
+The Climate Control System emulates a household thermostat in embedded Linux. A user can set a desired temperature via physical controls while the system monitors ambient temperature from a sensor. The system decides whether to turn on a heater or AC based on temperature readings and user input, and displays current status on an LCD.
+
+# Target Build System
+The target build system will use Buildroot for the Linux kernel. 
+
+# Hardware Platform
+The hardware platform will be a Raspberry Pi 3B.
+
+# Open Source Project Used
+No third-party open source packages other than Buildroot will be used.
+
+# Previously Discussed Content
+Course material relating to building a system with Buildroot and adding a custom device driver to a kernel image will be referenced for this project.
+
+# New Content
+Communication over I2C and GPIO for interfacing with the hardware devices used in this project were not covered in the course.
+
+# Shared Material
+No shared material will be used.
+
+# Source Code Organization
+Buildroot repository will be hosted at: TBD
+Device repository will be hosted at: TBD
+
+# Group Overview
+N/A
+
+# Blockers
+N/A
+
+# Schedule Page
+TBD
+
+
