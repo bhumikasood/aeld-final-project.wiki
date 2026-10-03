@@ -31,7 +31,7 @@ Communication over I2C and GPIO for interfacing with the hardware devices used i
 No shared material will be used.
 
 # Source Code Organization
-Buildroot and device driver repository will be hosted at: [Climate Control System](https://github.com/bhumikasood/aeld-final-project)
+Buildroot and device driver repository will be hosted at: [aesd-final-project](https://github.com/bhumikasood/aeld-final-project)
 
 # Group Overview
 N/A
