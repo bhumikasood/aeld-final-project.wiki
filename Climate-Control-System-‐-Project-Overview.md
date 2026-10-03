@@ -47,4 +47,4 @@ N/A
 N/A
 
 # Schedule Page
-[Schedule](https://github.com/users/bhumikasood/projects/1/views/1?groupedBy%5BcolumnId%5D=420668753)
+[Schedule](https://github.com/bhumikasood/aeld-final-project/wiki/Schedule)
