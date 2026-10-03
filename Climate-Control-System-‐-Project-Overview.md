@@ -1,13 +1,20 @@
 # Overview
 The Climate Control System emulates a household thermostat in embedded Linux. A user can set a desired temperature via physical controls while the system monitors ambient temperature from a sensor. The system decides whether to turn on a heater or AC based on temperature readings and user input, and displays current status on an LCD.
 
-## Hardware Components
+## Project Goals and Motivation
+
+### Goals
+* Implement a custom GPIO driver covering two digital inputs: an 8-position rotary selector switch (desired-temperature preset) and a single push button (climate mode).
+* Implement a custom I2C driver for the BME280 temperature sensor.
+* Implement a custom I2C driver for the LCD1602 display output.
+
+### Hardware Components
 * Temperature Sensor - BME280
 * LCD Display - LCD1602 (16x2 Character LCD)
 * Input Temperature Toggle - Mini 8-way Rotary Selector Switch
 * Mode Input - Push Button
 
-## High-Level Block Diagram
+### High-Level Block Diagram
 <p align="center">
   <img width="734" height="487" alt="Screenshot from 2026-10-03 14-30-42" src="https://github.com/user-attachments/assets/528cff51-3e3d-405b-b014-a7a9b160813a" />
 </p>
