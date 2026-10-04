@@ -15,7 +15,7 @@ Project Board: [Board](https://github.com/users/bhumikasood/projects/1/views/1?g
 | [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) | Blocked by #1. | Not Started |
 | [Write Userspace Application](https://github.com/bhumikasood/aeld-final-project/issues/6) | Blocked by #1. | Not Started |
 
-## Sprint 3
+## Sprint 3 - Not Started
 | Issue | Blocked By | Status |
 |---|---|---|
 | [Add Package for LCD](https://github.com/bhumikasood/aeld-final-project/issues/7) | Blocked by #1. | Not Started |
