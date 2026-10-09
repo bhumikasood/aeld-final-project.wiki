@@ -11,7 +11,7 @@ Project Board: [Board](https://github.com/users/bhumikasood/projects/1/views/1?g
 ## Sprint 2 - In Progress
 | Issue | Blocked By | Status |
 |---|---|---|
-| [Add Package for Push Button](https://github.com/bhumikasood/aeld-final-project/issues/4) | None | Not Started |
+| [Add Package for Push Button](https://github.com/bhumikasood/aeld-final-project/issues/4) | None | In Progress |
 | [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) | Need to solder header pins to part. | Not Started |
 | [Write Userspace Application](https://github.com/bhumikasood/aeld-final-project/issues/6) | Blocked by #5. | Not Started |
 
