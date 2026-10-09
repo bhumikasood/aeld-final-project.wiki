@@ -46,7 +46,7 @@ Device driver repository will be hosted at: [/drivers](https://github.com/bhumik
 N/A
 
 # Blockers
-Currently blocked on [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) in Sprint 2 since the sensor needs header pins to be soldered on before it can be tested. Currently awaiting an order for lead-free solder to arrive before this task can start.
+Resolved as of 10/9: Currently blocked on [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) in Sprint 2 since the sensor needs header pins to be soldered on before it can be tested. Currently awaiting an order for lead-free solder to arrive before this task can start.
 
 # Schedule Page
 [Schedule](https://github.com/bhumikasood/aeld-final-project/wiki/Schedule)
