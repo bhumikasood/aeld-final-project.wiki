@@ -40,13 +40,15 @@ No shared material will be used.
 # Source Code Organization
 Buildroot repository will be hosted at: [aesd-final-project](https://github.com/bhumikasood/aeld-final-project)
 
-Device driver repository will be hosted at: [/drivers](https://github.com/bhumikasood/aeld-final-project)
+Device driver repository will be hosted at: [/src](https://github.com/bhumikasood/aeld-final-project/tree/main/base_external/package/climate_control/src)
 
 # Group Overview
 N/A
 
 # Blockers
-Resolved as of 10/9: Currently blocked on [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) in Sprint 2 since the sensor needs header pins to be soldered on before it can be tested. Currently awaiting an order for lead-free solder to arrive before this task can start.
+| Status | Issue | Resolution |
+|---|---|---|
+| Resolved as of 10/9 | Blocked on [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) in Sprint 2 since the sensor needs header pins to be soldered on before it can be tested. Currently awaiting an order for lead-free solder to arrive before this task can start. | I was able to use the on-chip Qwiic connector with a STEMMA QT cable I already happened to have on hand for another sensor in lieu of soldering the header pins. This meant I did not have to wait for the order to arrive and was able to begin working. |
 
 # Schedule Page
 [Schedule](https://github.com/bhumikasood/aeld-final-project/wiki/Schedule)
