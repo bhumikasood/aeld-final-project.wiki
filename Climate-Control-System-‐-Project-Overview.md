@@ -6,7 +6,7 @@ The Climate Control System emulates a household thermostat in embedded Linux. A 
 ### Goals
 * Implement a custom GPIO driver covering two digital inputs: an 8-position rotary selector switch (desired-temperature preset) and a single push button (climate mode).
 * Implement a custom I2C driver for the BME280 temperature sensor.
-* Implement a custom I2C driver for the LCD1602 display output.
+* Implement a custom GPIO driver for the LCD1602 display output.
 
 ### Hardware Components
 * Temperature Sensor - BME280
@@ -16,7 +16,7 @@ The Climate Control System emulates a household thermostat in embedded Linux. A 
 
 ### High-Level Block Diagram
 <p align="center">
-  <img width="734" height="487" alt="Screenshot from 2026-10-03 14-30-42" src="https://github.com/user-attachments/assets/528cff51-3e3d-405b-b014-a7a9b160813a" />
+<img width="734" height="487" alt="Screenshot from 2026-10-12 18-50-12" src="https://github.com/user-attachments/assets/d72014af-7dbc-4e59-94b0-befb8e3cf219" />
 </p>
 
 # Target Build System
