@@ -15,9 +15,9 @@ Project Board: [Board](https://github.com/users/bhumikasood/projects/1/views/1?g
 | [Add Package for Temperature Sensor](https://github.com/bhumikasood/aeld-final-project/issues/5) | Resolved: See details [here](https://github.com/bhumikasood/aeld-final-project/issues/5#issuecomment-6091263096) | Complete |
 | [Write Userspace Application](https://github.com/bhumikasood/aeld-final-project/issues/6) | None | Complete |
 
-## Sprint 3 - In Progress
+## Sprint 3 - Complete :white_check_mark:
 | Issue | Blocked By | Status |
 |---|---|---|
-| [Add Package for LCD](https://github.com/bhumikasood/aeld-final-project/issues/7) | None | In Progress |
-| [Add Humidity Feature to Temperature Driver](https://github.com/bhumikasood/aeld-final-project/issues/8) | None | Not Started |
-| [Refine Climate Controls](https://github.com/bhumikasood/aeld-final-project/issues/9) | None | Not Started |
+| [Add Package for LCD](https://github.com/bhumikasood/aeld-final-project/issues/7) | None | Complete |
+| [Add Humidity Feature to Temperature Driver](https://github.com/bhumikasood/aeld-final-project/issues/8) | None | Complete |
+| [Refine Climate Controls](https://github.com/bhumikasood/aeld-final-project/issues/9) | None | Complete |
